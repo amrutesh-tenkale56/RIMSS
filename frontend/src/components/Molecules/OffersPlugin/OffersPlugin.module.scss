@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap");
+
+.offersContainer {
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 16px rgba(80, 80, 180, 0.08);
+  padding: 2rem 1.5rem;
+  margin: 2rem 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  transition: box-shadow 0.2s;
+  &:hover {
+    box-shadow: 0 8px 32px rgba(80, 80, 180, 0.15);
+  }
+}
+
+.title {
+  color: #3b3b7a;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.offerList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.offerItem {
+  background: #fff;
+  border-radius: 0.7rem;
+  margin-bottom: 0.7rem;
+  padding: 0.7rem 1rem;
+  color: #444;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(80, 80, 180, 0.06);
+  transition: background 0.2s;
+  &:hover {
+    background: #f0f4ff;
+  }
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  color: #fff;
+  border-radius: 50%;
+  width: 1.6em;
+  height: 1.6em;
+  text-align: center;
+  line-height: 1.6em;
+  font-weight: bold;
+  margin-right: 0.7em;
+  font-size: 1em;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.12);
+}
+
+.dark {
+  background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+  color: #e2e8f0;
+}

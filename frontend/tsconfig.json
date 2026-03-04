@@ -1,0 +1,62 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "es2020"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "paths": {
+      "@/api": [
+        "./src/api/index.ts"
+      ],
+      "@/components": [
+        "./src/components/index.ts"
+      ],
+      "@/lib": [
+        "./src/lib/index.ts"
+      ],
+      "@/plugins": [
+        "./src/plugins/index.ts"
+      ],
+      "@/services": [
+        "./src/services/index.ts"
+      ],
+      "@/styles": [
+        "./src/styles/index.scss"
+      ],
+      "@/store": [
+        "./src/store/index.ts"
+      ],
+      "@/utils": [
+        "./src/utils/index.ts"
+      ]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "src/**/*",
+    "*.d.ts",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

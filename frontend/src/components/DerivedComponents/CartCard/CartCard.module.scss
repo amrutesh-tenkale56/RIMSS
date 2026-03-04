@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap");
+
+.cartContainer {
+  margin: 2rem 0;
+}
+
+.cartTitle {
+  color: #6366f1;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.cartCard {
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 16px rgba(80, 80, 180, 0.08);
+  padding: 1.2rem 1rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  transition:
+    box-shadow 0.2s,
+    background 0.2s;
+
+  &:hover {
+    box-shadow: 0 8px 32px rgba(80, 80, 180, 0.15);
+    background: #f0f4ff;
+  }
+}
+
+.cartRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cartImage {
+  width: 96px;
+  height: 96px;
+  border-radius: 0.7rem;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+}
+
+.cartName {
+  font-weight: 600;
+  color: #3b3b7a;
+  margin-bottom: 0.3rem;
+}
+
+.cartQty {
+  color: #6b7280;
+  font-size: 0.98em;
+}
+
+.cartPrice {
+  color: #6366f1;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.cartBtn {
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.7em;
+  padding: 0.5em 1.2em;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
+
+  &:hover {
+    background: linear-gradient(90deg, #818cf8 0%, #6366f1 100%);
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.18);
+  }
+}
+
+.cartSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.cartProceedBtn {
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.7em;
+  padding: 0.7em 1.5em;
+  font-size: 1.1em;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1.2rem;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
+  transition:
+    background 0.2s,
+    box-shadow 0.2s;
+
+  &:hover {
+    background: linear-gradient(90deg, #818cf8 0%, #6366f1 100%);
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.18);
+  }
+}

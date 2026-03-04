@@ -1,0 +1,27 @@
+{
+  "name": "feature-flag-api",
+  "version": "1.0.0",
+  "description": "Feature Flag Management API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "format": "prettier --write .",
+    "test": "jest --watch"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "stripe": "^12.0.0",
+    "zod": "^3.22.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "prettier": "^3.7.4",
+    "sqlite3": "^5.1.7"
+  }
+}
